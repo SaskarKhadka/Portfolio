@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saskarkhadka.com.np/sitemap.xml

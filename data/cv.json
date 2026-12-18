@@ -1,0 +1,199 @@
+{
+  "general": {
+    "name": "Saskar Khadka",
+    "title": "Data Analyst",
+    "contact": [
+      {
+        "label": "saskar.khadka@gmail.com",
+        "url": "mailto:saskar.khadka@gmail.com"
+      },
+      {
+        "label": "+977 9867994560"
+      },
+      {
+        "label": "Lalitpur, Nepal"
+      }
+    ],
+    "links": [
+      {
+        "label": "github.com/SaskarKhadka",
+        "url": "https://github.com/SaskarKhadka"
+      },
+      {
+        "label": "linkedin.com/in/SaskarKhadka",
+        "url": "https://linkedin.com/in/SaskarKhadka"
+      },
+      {
+        "label": "orcid.org/0009-0006-1459-3486",
+        "url": "https://orcid.org/0009-0006-1459-3486"
+      }
+    ],
+    "details": {
+      "Nationality": "Nepali"
+    },
+    "profile": "I’m a data analyst with a background in computer engineering and an interest in machine learning. My projects include building Nepali datasets, training language models, and evaluating them on tasks such as text summarization."
+  },
+  "interests": [
+    "Deep Learning",
+    "AI",
+    "ML",
+    "Data"
+  ],
+  "experience": [
+    {
+      "role": "Data Analyst",
+      "org": "Bhoos Entertainment Pvt. Ltd.",
+      "location": "Jwagal, Lalitpur, Nepal",
+      "period": "Jul 2024 – Present",
+      "points": [
+        "Action verb + what you did + measurable result."
+      ]
+    },
+    {
+      "role": "Data Analyst Intern",
+      "org": "Bhoos Entertainment Pvt. Ltd.",
+      "location": "Jwagal, Lalitpur, Nepal",
+      "period": "Apr 2024 – Jul 2024",
+      "points": [
+        "Action verb + what you did + measurable result."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "role": "B.E. Computer Engineering",
+      "org": "Kathmandu University",
+      "location": "Dhulikhel, Nepal",
+      "period": "2019 – 2024",
+      "detail": "Thesis: Title of thesis. Supervisor: Dr. Name.",
+      "points": []
+    }
+  ],
+  "publications": [
+    {
+      "authors": [
+        "Saskar Khadka",
+        "Pawan Khatri"
+      ],
+      "year": 2026,
+      "title": "Evaluating Transformers with NepSum: A Large-Scale Dataset for Nepali Abstractive Summarization",
+      "venue": "9th International Conference on Natural Language and Speech Processing (ICNLSP-2026), pp. 279–289",
+      "url": "https://aclanthology.org/2026.icnlsp-1.26/",
+      "publisher": "Association for Computational Linguistics (ACL)"
+    }
+  ],
+  "conferences": [
+    {
+      "name": "9th International Conference on Natural Language and Speech Processing",
+      "location": "Trento, Italy",
+      "period": "September 2026",
+      "detail": "Delivered a virtual oral presentation of the peer-reviewed paper \"Evaluating Transformers with NepSum: A Large-Scale Dataset for Nepali Abstractive Summarization\"."
+    }
+  ],
+  "projects": [
+    {
+      "role": "nepBART",
+      "org": "Python, PyTorch, HuggingFace",
+      "period": "2024 - Present",
+      "url": "https://github.com/SaskarKhadka/nepBART",
+      "points": [
+        "Curated a dataset of around 2.2M Nepali articles for pretraining.",
+        "Pre-trained a 70M-parameter BART model for Nepali language from scratch using the denoising objective.",
+        "Fine-tuned and evaluated the model across downstream generation and classification tasks.",
+        "Implemented instruction tuning by combining publicly available datasets following the [FLAN](https://arxiv.org/abs/2109.01652) methodology."
+      ]
+    },
+    {
+      "role": "NEPSE ML Pipeline",
+      "org": "sklearn, HuggingFace, Tensorflow, React, FastAPI",
+      "period": "2023 - 2024",
+      "url": "https://github.com/SaskarKhadka/Nepali-News-Headline-Generation",
+      "points": [
+        "Developed an abstractive summarization system that generates concise Nepali headlines from news articles.",
+        "Built a web interface with React and a FastAPI backend for submitting articles and viewing generated headlines."
+      ]
+    },
+    {
+      "role": "Nepali Abstractive Summarization",
+      "org": "PyTorch, HuggingFace, Tensorflow, React, FastAPI",
+      "period": "2023 - 2024",
+      "url": "https://github.com/SaskarKhadka/Nepali-News-Headline-Generation",
+      "points": [
+        "Developed an abstractive summarization system that generates concise Nepali headlines from news articles.",
+        "Built a web interface with React and a FastAPI backend for submitting articles and viewing generated headlines."
+      ]
+    },
+    {
+      "role": "Nepali NER-POS",
+      "org": "PyTorch, HuggingFace, Tensorflow, React, FastAPI",
+      "period": "2023 - 2024",
+      "url": "https://github.com/SaskarKhadka/Nepali-News-Headline-Generation",
+      "points": [
+        "Developed an abstractive summarization system that generates concise Nepali headlines from news articles.",
+        "Built a web interface with React and a FastAPI backend for submitting articles and viewing generated headlines."
+      ]
+    },
+    {
+      "role": "S2GC",
+      "org": "PyTorch, HuggingFace, Tensorflow, React, FastAPI",
+      "period": "2023 - 2024",
+      "url": "https://github.com/SaskarKhadka/Nepali-News-Headline-Generation",
+      "points": [
+        "Developed an abstractive summarization system that generates concise Nepali headlines from news articles.",
+        "Built a web interface with React and a FastAPI backend for submitting articles and viewing generated headlines."
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "role": "1st Place - AICRUSADE 2023",
+      "org": "Kathmandu University Aritifical Intelligence Club",
+      "period": "2023",
+      "detail": "Developed Aagooo (Fire), a hardware-integrated forest fire detection system that uses YOLOv8 to detect fires and automatically sends an alert to rangers with images.",
+      "url": "https://saskarkhadka.com.np/certificates/2023-ai-hackathon.jpg"
+    },
+    {
+      "role": "Bhoos Scholarship — Special Mention",
+      "org": "Bhoos Entertainment Pvt. Ltd.",
+      "period": "2024",
+      "detail": "Awarded a Data Analyst internship through the Bhoos scholarship program for my Nepali Abstractive Summarization project.",
+      "url": "https://saskarkhadka.com.np/certificates/bhoos-special-mention.jpg"
+    }
+  ],
+  "certifications": [
+    {
+      "role": "DevOps with Docker",
+      "org": "University of Helsinki and Eficode",
+      "period": "2025",
+      "points": [
+        "[Docker Basics](https://saskarkhadka.com.np/certificates/helsinki-docker-basics.png)",
+        "[Docker Compose](https://saskarkhadka.com.np/certificates/helsinki-docker-compose.png)",
+        "[Docker Security and Optimization](https://saskarkhadka.com.np/certificates/helsinki-docker-security-and-opt.png)"
+      ]
+    }
+  ],
+  "skills": {
+    "Languages": [
+      "JavaScript",
+      "Python"
+    ],
+    "Tools": [
+      "Git",
+      "Docker",
+      "Docker",
+      "Pytorch",
+      "Tensorflow",
+      "Airflow"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Nepali",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Band 8"
+    }
+  ]
+}
